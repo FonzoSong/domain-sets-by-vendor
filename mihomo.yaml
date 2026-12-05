@@ -1,3 +1,4 @@
+
 rule-providers:
   ai_ai:
     type: http
@@ -990,63 +991,63 @@ rule-providers:
     type: http
     behavior: domain
     format: text
-    url: https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/reject.txt
+    url: https://raw.githubusercontent.com/FonzoSong/domain-sets-by-vendor/main/Microsoft/reject
     path: ./rule-providers/loyalsoldier_reject.yaml
     interval: 86400
   private:
     type: http
     behavior: domain
     format: text
-    url: https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/private.txt
+    url: https://raw.githubusercontent.com/FonzoSong/domain-sets-by-vendor/main/Microsoft/private
     path: ./rule-providers/loyalsoldier_private.yaml
     interval: 86400
   lancidr:
     type: http
     behavior: ipcidr
     format: text
-    url: https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/lancidr.txt
+    url: https://raw.githubusercontent.com/FonzoSong/domain-sets-by-vendor/main/Microsoft/lancidr
     path: ./rule-providers/loyalsoldier_lancidr.yaml
     interval: 86400
   cncidr:
     type: http
     behavior: ipcidr
     format: text
-    url: https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/cncidr.txt
+    url: https://raw.githubusercontent.com/FonzoSong/domain-sets-by-vendor/main/Microsoft/cncidr
     path: ./rule-providers/loyalsoldier_cncidr.yaml
     interval: 86400
   direct:
     type: http
     behavior: domain
     format: text
-    url: https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/direct.txt
+    url: https://raw.githubusercontent.com/FonzoSong/domain-sets-by-vendor/main/Microsoft/direct
     path: ./rule-providers/loyalsoldier_direct.yaml
     interval: 86400
   applications:
     type: http
     behavior: classical
     format: text
-    url: https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/applications.txt
+    url: https://raw.githubusercontent.com/FonzoSong/domain-sets-by-vendor/main/Microsoft/applications
     path: ./rule-providers/loyalsoldier_applications.yaml
     interval: 86400
   telegramcidr:
     type: http
     behavior: ipcidr
     format: text
-    url: https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/telegramcidr.txt
+    url: https://raw.githubusercontent.com/FonzoSong/domain-sets-by-vendor/main/Microsoft/telegramcidr
     path: ./rule-providers/loyalsoldier_telegramcidr.yaml
     interval: 86400
   proxy:
     type: http
     behavior: domain
     format: text
-    url: https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/proxy.txt
+    url: https://raw.githubusercontent.com/FonzoSong/domain-sets-by-vendor/main/Microsoft/proxy
     path: ./rule-providers/loyalsoldier_proxy.yaml
     interval: 86400
   gfw:
     type: http
     behavior: domain
     format: text
-    url: https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/gfw.txt
+    url: https://raw.githubusercontent.com/FonzoSong/domain-sets-by-vendor/main/Microsoft/gfw
     path: ./rule-providers/loyalsoldier_gfw.yaml
     interval: 86400
 proxy-groups:
