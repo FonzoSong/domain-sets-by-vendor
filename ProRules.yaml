@@ -991,63 +991,56 @@ rule-providers:
     type: http
     behavior: domain
     format: text
-    url: https://raw.githubusercontent.com/FonzoSong/domain-sets-by-vendor/main/Microsoft/reject
+    url: https://raw.githubusercontent.com/FonzoSong/domain-sets-by-vendor/main/reject
     path: ./rule-providers/loyalsoldier_reject.yaml
     interval: 86400
   private:
     type: http
     behavior: domain
     format: text
-    url: https://raw.githubusercontent.com/FonzoSong/domain-sets-by-vendor/main/Microsoft/private
+    url: https://raw.githubusercontent.com/FonzoSong/domain-sets-by-vendor/main/private
     path: ./rule-providers/loyalsoldier_private.yaml
     interval: 86400
   lancidr:
     type: http
     behavior: ipcidr
     format: text
-    url: https://raw.githubusercontent.com/FonzoSong/domain-sets-by-vendor/main/Microsoft/lancidr
+    url: https://raw.githubusercontent.com/FonzoSong/domain-sets-by-vendor/main/lancidr
     path: ./rule-providers/loyalsoldier_lancidr.yaml
     interval: 86400
   cncidr:
     type: http
     behavior: ipcidr
     format: text
-    url: https://raw.githubusercontent.com/FonzoSong/domain-sets-by-vendor/main/Microsoft/cncidr
+    url: https://raw.githubusercontent.com/FonzoSong/domain-sets-by-vendor/main/cncidr
     path: ./rule-providers/loyalsoldier_cncidr.yaml
     interval: 86400
   direct:
     type: http
     behavior: domain
     format: text
-    url: https://raw.githubusercontent.com/FonzoSong/domain-sets-by-vendor/main/Microsoft/direct
+    url: https://raw.githubusercontent.com/FonzoSong/domain-sets-by-vendor/main/direct
     path: ./rule-providers/loyalsoldier_direct.yaml
     interval: 86400
   applications:
     type: http
     behavior: classical
     format: text
-    url: https://raw.githubusercontent.com/FonzoSong/domain-sets-by-vendor/main/Microsoft/applications
+    url: https://raw.githubusercontent.com/FonzoSong/domain-sets-by-vendor/main/applications
     path: ./rule-providers/loyalsoldier_applications.yaml
     interval: 86400
   telegramcidr:
     type: http
     behavior: ipcidr
     format: text
-    url: https://raw.githubusercontent.com/FonzoSong/domain-sets-by-vendor/main/Microsoft/telegramcidr
+    url: https://raw.githubusercontent.com/FonzoSong/domain-sets-by-vendor/main/telegramcidr
     path: ./rule-providers/loyalsoldier_telegramcidr.yaml
-    interval: 86400
-  proxy:
-    type: http
-    behavior: domain
-    format: text
-    url: https://raw.githubusercontent.com/FonzoSong/domain-sets-by-vendor/main/Microsoft/proxy
-    path: ./rule-providers/loyalsoldier_proxy.yaml
     interval: 86400
   gfw:
     type: http
     behavior: domain
     format: text
-    url: https://raw.githubusercontent.com/FonzoSong/domain-sets-by-vendor/main/Microsoft/gfw
+    url: https://raw.githubusercontent.com/FonzoSong/domain-sets-by-vendor/main/gfw
     path: ./rule-providers/loyalsoldier_gfw.yaml
     interval: 86400
 proxy-groups:
@@ -1546,5 +1539,4 @@ prepend-rules:
 - RULE-SET,repository_sourceforge,开发与下载
 - RULE-SET,repository_sourcehut,开发与下载
 - RULE-SET,gfw,国际通用
-- RULE-SET,proxy,国际通用
 - MATCH,国际通用
