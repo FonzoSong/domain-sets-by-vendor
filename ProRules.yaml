@@ -992,56 +992,56 @@ rule-providers:
     behavior: domain
     format: text
     url: https://raw.githubusercontent.com/FonzoSong/domain-sets-by-vendor/main/reject
-    path: ./rule-providers/loyalsoldier_reject.yaml
+    path: ./rule-providers/repository_reject.yaml
     interval: 86400
   private:
     type: http
     behavior: domain
     format: text
     url: https://raw.githubusercontent.com/FonzoSong/domain-sets-by-vendor/main/private
-    path: ./rule-providers/loyalsoldier_private.yaml
+    path: ./rule-providers/repository_private.yaml
     interval: 86400
   lancidr:
     type: http
     behavior: ipcidr
     format: text
     url: https://raw.githubusercontent.com/FonzoSong/domain-sets-by-vendor/main/lancidr
-    path: ./rule-providers/loyalsoldier_lancidr.yaml
+    path: ./rule-providers/repository__lancidr.yaml
     interval: 86400
   cncidr:
     type: http
     behavior: ipcidr
     format: text
     url: https://raw.githubusercontent.com/FonzoSong/domain-sets-by-vendor/main/cncidr
-    path: ./rule-providers/loyalsoldier_cncidr.yaml
+    path: ./rule-providers/repository_cncidr.yaml
     interval: 86400
   direct:
     type: http
     behavior: domain
     format: text
     url: https://raw.githubusercontent.com/FonzoSong/domain-sets-by-vendor/main/direct
-    path: ./rule-providers/loyalsoldier_direct.yaml
+    path: ./rule-providers/repository_direct.yaml
     interval: 86400
   applications:
     type: http
     behavior: classical
     format: text
     url: https://raw.githubusercontent.com/FonzoSong/domain-sets-by-vendor/main/applications
-    path: ./rule-providers/loyalsoldier_applications.yaml
+    path: ./rule-providers/repository_applications.yaml
     interval: 86400
   telegramcidr:
     type: http
     behavior: ipcidr
     format: text
     url: https://raw.githubusercontent.com/FonzoSong/domain-sets-by-vendor/main/telegramcidr
-    path: ./rule-providers/loyalsoldier_telegramcidr.yaml
+    path: ./rule-providers/repository_telegramcidr.yaml
     interval: 86400
   gfw:
     type: http
     behavior: domain
     format: text
     url: https://raw.githubusercontent.com/FonzoSong/domain-sets-by-vendor/main/gfw
-    path: ./rule-providers/loyalsoldier_gfw.yaml
+    path: ./rule-providers/repository_gfw.yaml
     interval: 86400
 proxy-groups:
 - name: 节点选择
