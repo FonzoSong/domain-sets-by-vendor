@@ -1073,20 +1073,17 @@ proxy-groups:
   default-selected: 普通组
 - name: 普通组
   type: select
-  use:
-  - 订阅
   exclude-filter: (?i)(家宽|家庭宽带|家庭寬頻|住宅|residential|home.?broadband|home.?ip|专线|專線|zhuan.?xian|dedicated|\bIPLC\b|\bIEPL\b)
+  include-all: true
 - name: 家宽组
   type: select
-  use:
-  - 订阅
   filter: (?i)家宽|家庭宽带|家庭寬頻|住宅|residential|home.?broadband|home.?ip
+  include-all: true
 - name: 专线组
   type: select
-  use:
-  - 订阅
   filter: (?i)专线|專線|zhuan.?xian|dedicated|\bIPLC\b|\bIEPL\b
   exclude-filter: (?i)家宽|家庭宽带|家庭寬頻|住宅|residential|home.?broadband|home.?ip
+  include-all: true
 - name: 地区总组
   type: select
   proxies:
@@ -1107,146 +1104,130 @@ proxy-groups:
   - 其他地区节点
 - name: 香港节点
   type: url-test
-  use:
-  - 订阅
   filter: (?i)香港|\bHK\b|Hong Kong
   exclude-filter: (?i)家宽|家庭宽带|家庭寬頻|住宅|residential|home.?broadband|home.?ip
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
+  include-all: true
 - name: 台湾节点
   type: url-test
-  use:
-  - 订阅
   filter: (?i)台湾|台灣|\bTW\b|Taiwan
   exclude-filter: (?i)家宽|家庭宽带|家庭寬頻|住宅|residential|home.?broadband|home.?ip
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
+  include-all: true
 - name: 日本节点
   type: url-test
-  use:
-  - 订阅
   filter: (?i)日本|\bJP\b|Japan
   exclude-filter: (?i)家宽|家庭宽带|家庭寬頻|住宅|residential|home.?broadband|home.?ip
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
+  include-all: true
 - name: 新加坡节点
   type: url-test
-  use:
-  - 订阅
   filter: (?i)新加坡|\bSG\b|Singapore
   exclude-filter: (?i)家宽|家庭宽带|家庭寬頻|住宅|residential|home.?broadband|home.?ip
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
+  include-all: true
 - name: 韩国节点
   type: url-test
-  use:
-  - 订阅
   filter: (?i)韩国|韓國|\bKR\b|South Korea|Korea
   exclude-filter: (?i)家宽|家庭宽带|家庭寬頻|住宅|residential|home.?broadband|home.?ip
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
+  include-all: true
 - name: 美国节点
   type: url-test
-  use:
-  - 订阅
   filter: (?i)美国|\bUS\b|United States|\bUSA\b|America
   exclude-filter: (?i)家宽|家庭宽带|家庭寬頻|住宅|residential|home.?broadband|home.?ip
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
+  include-all: true
 - name: 加拿大节点
   type: url-test
-  use:
-  - 订阅
   filter: (?i)加拿大|\bCA\b|Canada
   exclude-filter: (?i)家宽|家庭宽带|家庭寬頻|住宅|residential|home.?broadband|home.?ip
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
+  include-all: true
 - name: 英国节点
   type: url-test
-  use:
-  - 订阅
   filter: (?i)英国|\bUK\b|\bGB\b|United Kingdom|Britain
   exclude-filter: (?i)家宽|家庭宽带|家庭寬頻|住宅|residential|home.?broadband|home.?ip
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
+  include-all: true
 - name: 德国节点
   type: url-test
-  use:
-  - 订阅
   filter: (?i)德国|\bDE\b|Germany|Deutschland
   exclude-filter: (?i)家宽|家庭宽带|家庭寬頻|住宅|residential|home.?broadband|home.?ip
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
+  include-all: true
 - name: 法国节点
   type: url-test
-  use:
-  - 订阅
   filter: (?i)法国|\bFR\b|France
   exclude-filter: (?i)家宽|家庭宽带|家庭寬頻|住宅|residential|home.?broadband|home.?ip
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
+  include-all: true
 - name: 荷兰节点
   type: url-test
-  use:
-  - 订阅
   filter: (?i)荷兰|\bNL\b|Netherlands|Holland
   exclude-filter: (?i)家宽|家庭宽带|家庭寬頻|住宅|residential|home.?broadband|home.?ip
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
+  include-all: true
 - name: 土耳其节点
   type: url-test
-  use:
-  - 订阅
   filter: (?i)土耳其|\bTR\b|Turkey|Türkiye
   exclude-filter: (?i)家宽|家庭宽带|家庭寬頻|住宅|residential|home.?broadband|home.?ip
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
+  include-all: true
 - name: 印度节点
   type: url-test
-  use:
-  - 订阅
   filter: (?i)印度|\bIN\b|India
   exclude-filter: (?i)家宽|家庭宽带|家庭寬頻|住宅|residential|home.?broadband|home.?ip
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
+  include-all: true
 - name: 澳大利亚节点
   type: url-test
-  use:
-  - 订阅
   filter: (?i)澳大利亚|\bAU\b|Australia
   exclude-filter: (?i)家宽|家庭宽带|家庭寬頻|住宅|residential|home.?broadband|home.?ip
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
+  include-all: true
 - name: 其他地区节点
   type: url-test
-  use:
-  - 订阅
   filter: (?i).*
   exclude-filter: (?i)(港|\bHK\b|Hong Kong|湾|台灣|\bTW\b|Taiwan|本|\bJP\b|Japan|加坡|\bSG\b|Singapore|国|韓國|\bKR\b|South Korea|Korea|国|\bUS\b|United
     States|\bUSA\b|America|拿大|\bCA\b|Canada|国|\bUK\b|\bGB\b|United Kingdom|Britain|国|\bDE\b|Germany|Deutschland|国|\bFR\b|France|兰|\bNL\b|Netherlands|Holland|耳其|\bTR\b|Turkey|Türkiye|度|\bIN\b|India|大利亚|\bAU\b|Australia|家宽|家庭宽带|家庭寬頻|住宅|residential|home.?broadband|home.?ip)
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
+  include-all: true
 - name: AI
   type: select
-  use:
-  - 订阅
   filter: (?i)((美国|United States|\bUS\b|\bUSA\b|America).*(家宽|家庭宽带|家庭寬頻|住宅|residential|home.?broadband|home.?ip)|(家宽|家庭宽带|家庭寬頻|住宅|residential|home.?broadband|home.?ip).*(美国|United
     States|\bUS\b|\bUSA\b|America))
+  include-all: true
 - name: OpenAI
   type: select
   proxies:
@@ -1297,10 +1278,9 @@ proxy-groups:
   default-selected: AI
 - name: 支付金融
   type: select
-  use:
-  - 订阅
   filter: (?i)((美国|United States|\bUS\b|\bUSA\b|America).*(家宽|家庭宽带|家庭寬頻|住宅|residential|home.?broadband|home.?ip)|(家宽|家庭宽带|家庭寬頻|住宅|residential|home.?broadband|home.?ip).*(美国|United
     States|\bUS\b|\bUSA\b|America))
+  include-all: true
 - name: PayPal
   type: select
   proxies:
@@ -1566,3 +1546,4 @@ prepend-rules:
 - RULE-SET,repository_sourcehut,开发与下载
 - RULE-SET,gfw,国际通用
 - RULE-SET,proxy,国际通用
+- MATCH,国际通用
